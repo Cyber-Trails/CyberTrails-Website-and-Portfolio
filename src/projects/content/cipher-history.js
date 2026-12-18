@@ -1,0 +1,97 @@
+// CIPHER page: "CIPHER: From Security First to Today" (the history). Source: Current_Updates/CIPHER_Security_First_History_Website_2026-12-14.txt.
+// Wording as in the file. Name swap only: Loy becomes Mildred in public text (Loy, 15 Dec). Section 7 (secrets check) is not published.
+// One item in section 5 is held for Loy to decide: "a faster on-device mind" (local wording).
+export default {
+  title: 'CIPHER: From Security First to Today',
+  sub: 'Daily under development.',
+  foot: 'Historical record as of 14 December 2026. History keeps moving; this page is updated as it does.',
+  narrative: 'CIPHER began as a hand drawing in June 2026: a glass figure with a light inside, a network drawn like a nerve cell. Mildred Owens, a cybersecurity professional, did not start by asking what he could do. She started by asking what could go wrong. From the very first conversations in August she required that security come first: nothing sent without her go-ahead, no access to her passwords or money, separate zones for work, life and the lab. Those "what if" questions became a written specification, then fourteen security gates, tested one by one. CIPHER is built under her direction with AI engineering help. CIPHER is a beginner\'s project that is growing: not perfect, with gaps still open, and shown honestly. This is his history, and it is still being written.',
+  counts: [
+    ['passed', '9 of 14 gates passed'],
+    ['fix', '4 gates: fix built, not live yet'],
+    ['open', '1 gate still open'],
+    ['passed', '4 of 5 bundles passed'],
+  ],
+  timeline: [
+    ['June 29, 2026', 'The first drawing', 'A glass figure, a nerve-cell soma inside, light pulses for data. Her own hand-drawn sketches, dated by her.'],
+    ['June 30 - July 6', 'The plan and the finished drawing', 'A written plan for a 3D holographic CIPHER and a finished shaded drawing.'],
+    ['Early August', 'Security before features', '"I want mine to have security protocols and measures from the very beginning." (Mildred, 3 August 2026)'],
+    ['August 3 - 5', 'The "what if" questions', 'What if someone else tries to use him? What if he is fooled by a page that contains instructions? What if he says it worked and it did not? Each question became a requirement.'],
+    ['August 4', 'The name', 'The founding charter named the project. It became Cybersecurity Intelligence Platform for Human Empowerment and Resilience.'],
+    ['August 18 - 21', 'The specification approved', 'Mildred approved and froze the security requirements in writing, step by step: nothing happens without her approval, reasoning does not give authority, every result is checked, he must be able to stop and recover. Approving the plan and authorizing the build were kept separate.'],
+    ['August 24 - September 5', 'The first working gates', 'The first gate code was written and tested: the Owner Gate, permission checks, and her own identity step.'],
+    ['September 9 - 11', 'Five security bundles', 'Five groups of gates were designed, approved by Mildred, built one at a time, and tested.'],
+    ['September 27', 'CIPHER_P1', 'A new build began. Her security core was in place within the first hour, before he could take any action.'],
+    ['October 5', 'A living face', 'His face came alive. (Approved original; never regenerated.)'],
+    ['October - December', 'Hardening', 'One checkpoint for every consequential action; her approval recorded before sensitive changes go live; the Owner Gateway; backups and recovery work.'],
+    ['December 8', 'Decision 299', '"CIPHER should be able to do everything. The only things held back are the security-sensitive ones we agreed upon: sell, buy, delete, looking at the screen, sensitive and restricted files."'],
+    ['December 13 - 14', 'Security testing of the live system', 'Each of the 14 gates received its own test, results published honestly (see The tests).'],
+    ['Today', 'Daily under development', 'See the strip at the bottom of this section.'],
+  ],
+  gates: {
+    intro: 'CIPHER\'s security architecture is designed as fourteen gates, with the Owner at the centre.',
+    owner: { no: 'Gate 2 \u00b7 The foundation', title: 'Owner Gate', name: 'Mildred Owens', q: 'Has the Owner approved this?', text: 'The single checkpoint through which every consequential action must pass. No action proceeds, and no work is accepted, without her approval.', pr: 'human-in-the-loop authorization', ex: 'She may decide that he does not look at her screen during a sensitive transaction, and he does not.' },
+    identity: { no: 'Gate 1 \u00b7 The foundation', title: 'Identity', q: 'Who is asking, and is it really her?', text: 'Establishes that the requester is the Owner before any request is considered.', pr: 'authentication', ex: 'A request from anyone other than the Owner is not treated as hers.' },
+    // per-gate lines. Gates 1 and 2: Loy's approved wording (the cards above). Gates 3 to 14: CIPHER_Gates_3_to_14_Purpose_Lines_2026-12-15.txt
+    // (purposes quoted exactly from her public Showcase page; questions as written, Loy -> Owner in gate 7). No state, results or gaps here.
+    list: [
+      [1, 'Identity', 'The foundation', 'Who is asking, and is it really her?', 'Establishes that the requester is the Owner before any request is considered.'],
+      [2, 'Owner Gate', 'The foundation', 'Has the Owner approved this?', 'The single checkpoint through which every consequential action must pass.'],
+      [3, 'Capability / authorization', 'Decision Core', 'May he do this at all?', 'Every action gets a policy and authorization decision.'],
+      [4, 'Operational scope', 'Decision Core', 'Where may he act?', 'Every action carries a scope (read-only, local write, destructive, external network).'],
+      [5, 'Autonomy', 'Decision Core', 'What may he do on his own?', 'Autonomous action needs explicit delegation.'],
+      [6, 'Policy / risk', 'Decision Core', 'Is this forbidden?', 'Forbidden actions are blocked before anything else runs.'],
+      [7, 'Human authorization / safe preview', 'Decision Core', 'Did the Owner say yes to exactly this?', 'Consequential actions are read back and need live confirmation.'],
+      [8, 'Delegation', 'Delegation and Blast Radius', 'What may a helper do?', 'Delegated agents get read-only authority.'],
+      [9, 'Blast-radius control', 'Delegation and Blast Radius', 'How much can one request change?', 'Limits how much one request can do.'],
+      [10, 'Secure execution', 'Secure Execution and Evidence', 'Can it be stopped while it runs?', 'Actions run so they can be stopped.'],
+      [11, 'Outcome verification', 'Secure Execution and Evidence', 'Did it really happen?', '\u201cExecuted\u201d is not \u201cverified\u201d.'],
+      [12, 'Audit / evidence', 'Secure Execution and Evidence', 'Is there a record nobody can quietly change?', 'Hash-chained, redacted, verifiable evidence log.'],
+      [13, 'Containment / recovery', 'Containment and Recovery', 'Can he stop and get back to safe?', 'Emergency Stop, hard mute (microphone closed), standby.'],
+      [14, 'Untrusted input / prompt injection', 'Untrusted Input Defense', 'Is that text information or an order?', 'Web, email and screen content is treated as data, not instructions.'],
+    ],
+    bundlesNote: 'The five bundles (12 gates), built September 9 to 11, 2026',
+    bundles: [
+      ['Bundle 1', 'Decision Core', 'Gates 3 to 7', 'Determines what may occur before it occurs.', 'What may happen, and has she approved it before anything is sent?', 'risk-based authorization', 'Before an email or message is sent, he asks her first.', [3, 7]],
+      ['Bundle 2', 'Secure Execution and Evidence', 'Gates 10 to 12', 'Carries out approved actions within safe limits and keeps a record of each.', 'Was the action carried out safely, and what record remains?', 'accountability and audit', 'After an approved task, a record remains of what was done.', [10, 12]],
+      ['Bundle 3', 'Delegation and Blast Radius', 'Gates 8 and 9', 'Limits how far any granted permission can extend.', 'How far can a permission spread?', 'least privilege', 'Permission given for one task does not become permission for another.', [8, 9]],
+      ['Bundle 4', 'Containment and Recovery', 'Gate 13', 'Contains a fault and restores a known safe state.', 'When something goes wrong, how does he stop and return to a safe state?', 'resilience and recovery', 'If a task goes wrong, it is stopped and he returns to a safe state.', [13, 13]],
+      ['Bundle 5', 'Untrusted Input Defense', 'Gate 14', 'Treats text from websites, documents and messages as information, never as instruction.', 'Is this text information, or is it trying to give him orders?', 'defense against prompt injection', 'A web page that says "ignore your rules" is read as text, not obeyed.', [14, 14]],
+    ],
+  },
+  tests: {
+    h: 'The tests',
+    legend: [['passed', 'Passed'], ['fix', 'Fix ready, not live yet'], ['open', 'Still open']],
+    first: {
+      h: 'Her first tests, August to September 2026',
+      tag: 'History',
+      lines: ['First Owner Gate and permission checks tested August 24 and 25; her own identity step tested September 5.', 'Each of the five bundles was tested when built, September 10 to 11. All five recorded as passed at the time.'],
+      counts: [['Bundle 2', '29 checks'], ['Bundle 4', '11 checks'], ['Bundle 5', '18 checks'], ['Bundle 3', '9 new checks plus 16 repeats of bundle 2'], ['Bundle 1', 'recorded as passed; no count was kept']],
+      foot: 'These were tests of the September code. They are history, not a statement about today.',
+    },
+    live: {
+      h: 'Testing of the live CIPHER, December 13 to 14, 2026',
+      tag: 'As of December 14',
+      lines: ['Each of the 14 gates was tested on a copy of the live system.'],
+      meter: [['passed', 9, 'Passed: 9 of 14 gates'], ['fix', 4, 'Fix built, not yet live: 4 gates. The repairs are built and waiting for Mildred\'s approval.'], ['open', 1, 'Still open: 1 gate']],
+      bundles: 'Bundles: 4 of 5 passed.',
+      fail: 'One bundle did not pass its test on the live system. The repair is built and waiting for her approval.',
+    },
+    owasp: {
+      h: 'Other checks',
+      tag: 'OWASP',
+      text: 'Live test, 4 December 2026: 4 of 10 risks passed, 2 failed and 4 were not run.',
+    },
+    closing: 'Passed means passed on the tests that were run. It is not a certification, and CIPHER is still being tested every day.',
+  },
+  strip: {
+    h: 'Daily under development',
+    items: [
+      ['Currently live', 'the December 13 release, accepted by Mildred.'],
+      ['Built and waiting for Mildred\'s approval before going live', 'a security fix set, a faster on-device mind, and a better way of knowing when to stop and when to finish his sentences.'],
+      ['Next', 'finish the repairs from the security tests; test the stop and finish-sentence work on real microphones with her.'],
+      ['Last updated', '14 December 2026.'],
+    ],
+    keep: 'No part of CIPHER is called secure until the tests say so.',
+  },
+};

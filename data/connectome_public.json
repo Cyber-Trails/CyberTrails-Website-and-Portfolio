@@ -1,0 +1,601 @@
+{
+ "source": {
+  "snapshot": "CIPHER_Public_Technical_Documentation_SNAPSHOT_2026-11-06.md",
+  "medium": "https://medium.com/@cybertrails",
+  "notice": "Built from the Public Technical Edition snapshot (draft, not yet approved). Public view."
+ },
+ "core": {
+  "id": "cipher",
+  "title": "CIPHER",
+  "text": "CIPHER is an AI-powered operating platform for personal, professional and cybersecurity work, governed by its owner and built on defense in depth, Zero Trust, least privilege and privacy.",
+  "note": null
+ },
+ "parts": [
+  {
+   "id": "part-1",
+   "number": "1",
+   "title": "System Overview",
+   "status": "current",
+   "family": "identity",
+   "text": "",
+   "note": null,
+   "chapters": [
+    {
+     "id": "sec-1-1",
+     "number": "1.1",
+     "title": "Definition",
+     "status": "current",
+     "text": "CIPHER is an AI-powered operating platform for personal, professional and cybersecurity work, governed by its owner and built on defense in depth, Zero Trust, least privilege and privacy.",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-1-2",
+     "number": "1.2",
+     "title": "Mission and Identity",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-1-3",
+     "number": "1.3",
+     "title": "Capability Inventory",
+     "status": "current",
+     "text": "The inventory lists each capability as a precise technical statement. Stage 1 covers the components rewritten in this draft; the full register is carried into this table in Stage 2.",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-1-4",
+     "number": "1.4",
+     "title": "System Context",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    }
+   ],
+   "color": "#f2f6ff"
+  },
+  {
+   "id": "part-2",
+   "number": "2",
+   "title": "Security Architecture",
+   "status": "current",
+   "family": "security",
+   "text": "CIPHER can act on the User's computer: it opens applications, reads files, sends messages and reaches services on the network. It is therefore an attack surface in its own right. The security architecture exists to stop prompt injection, misuse of tools and accidental harm without turning ordinary use into a permission ceremony. This chapter specifies the principles, the layered control model, each control family, the change-control process that protects the controls themselves, and the honest status of every element.",
+   "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+   "chapters": [
+    {
+     "id": "sec-2-1",
+     "number": "2.1",
+     "title": "Security Principles: Defense in Depth",
+     "status": "current",
+     "text": "Defense in depth is the governing principle of the architecture and ranks first. No single check is trusted to prevent a harmful action. CIPHER instead places several independent controls in sequence, each able to stop an action on its own, above a protective floor that no setting, profile or instruction can switch off. If one control is bypassed, misconfigured or deceived, the next control still applies.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": [
+      "2.1.1 Defense in Depth",
+      "2.1.2 Code Decides, Not the Model",
+      "2.1.3 Zero Trust",
+      "2.1.4 Least Privilege",
+      "2.1.5 Privacy"
+     ]
+    },
+    {
+     "id": "sec-2-2",
+     "number": "2.2",
+     "title": "Layered Control Model",
+     "status": "current",
+     "text": "The controls are organised as concentric layers, from the outermost (protecting how CIPHER itself is changed) to the innermost (the protected assets), with evidence and recovery spanning all layers.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": []
+    },
+    {
+     "id": "sec-2-3",
+     "number": "2.3",
+     "title": "Permission Layer: the Owner Gateway",
+     "status": "current",
+     "text": "The Owner Gateway is the single checkpoint through which every consequential or forbidden action must pass. It denies by default: an action classed as consequential waits for the User's explicit, live approval; an action classed as forbidden never runs. It is the enforcement point for the \"code decides\" principle (2.1.2).",
+     "note": null,
+     "sections": [
+      "2.3.1 Purpose",
+      "2.3.2 Composition",
+      "2.3.3 Operating Parameters",
+      "2.3.4 Behaviour by State",
+      "2.3.5 Interfaces",
+      "2.3.6 Test and Acceptance Results",
+      "2.3.7 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-4",
+     "number": "2.4",
+     "title": "Identity and Owner Verification",
+     "status": "current",
+     "text": "Identity controls establish whether the User is present and how strongly that has been verified. Recognition and authorization are kept apart: recognition makes conversation natural; strong verification is reserved for high-risk actions. A high recognition score does not rule out impersonation, so recognition alone never authorizes a high-risk action.",
+     "note": null,
+     "sections": [
+      "2.4.1 Purpose",
+      "2.4.2 Composition",
+      "2.4.3 Operating Parameters",
+      "2.4.4 Behaviour by State",
+      "2.4.5 Test and Acceptance Results",
+      "2.4.6 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-5",
+     "number": "2.5",
+     "title": "Authorization Tiers and Least Privilege",
+     "status": "current",
+     "text": "Authorization tiers state, as data rather than as code paths, what CIPHER may do on its own, what it must announce, what requires the User's approval, and what it must never do. The governing principle is that CIPHER may improve how well it carries out what the User has already asked, within permissions it already holds; it may never widen what it is allowed to do.",
+     "note": null,
+     "sections": [
+      "2.5.1 Purpose",
+      "2.5.2 Composition and Operating Parameters",
+      "2.5.3 Behaviour by State",
+      "2.5.4 Test and Acceptance Results",
+      "2.5.5 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-6",
+     "number": "2.6",
+     "title": "Secret Isolation and Disclosure Control",
+     "status": "current",
+     "text": "Secret isolation ensures that keys, passwords and tokens can be used without ever being disclosed. Disclosure control decides, before any language model sees a request, what may be said in reply and to whom. The governing rule is that use is not disclosure: CIPHER may use a credential to perform an approved action without that credential ever appearing in a prompt, a reply, a record or a file.",
+     "note": null,
+     "sections": [
+      "2.6.1 Purpose",
+      "2.6.2 Composition and Operating Parameters",
+      "2.6.3 Behaviour by State",
+      "2.6.4 Test and Acceptance Results",
+      "2.6.5 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-7",
+     "number": "2.7",
+     "title": "Network Egress Control and Privacy",
+     "status": "current",
+     "text": "Egress control limits where CIPHER's own process may connect. Only approved services can be reached; any other connection is refused and recorded. Together with the provider data rules, it keeps private material inside approved boundaries and makes unexpected outbound traffic visible.",
+     "note": null,
+     "sections": [
+      "2.7.1 Purpose",
+      "2.7.2 Composition",
+      "2.7.3 Behaviour by State",
+      "2.7.4 Test and Acceptance Results",
+      "2.7.5 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-8",
+     "number": "2.8",
+     "title": "Change Control and the Deployment Gate",
+     "status": "current",
+     "text": "Change control protects the controls themselves. Every change to CIPHER is classified before work starts as low-risk or sensitive. Sensitive work, meaning anything touching security controls, authentication, identity, authorization, network access, model selection, core architecture or operational availability, requires real integration testing and a specific Owner approval of that exact change before it may be deployed. An unclassified path counts as sensitive. Rollback to an earlier deployed version is always permitted.",
+     "note": null,
+     "sections": [
+      "2.8.1 Purpose",
+      "2.8.2 Composition",
+      "2.8.3 Behaviour by State",
+      "2.8.4 Test and Acceptance Results",
+      "2.8.5 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-9",
+     "number": "2.9",
+     "title": "Evidence, Audit, Containment and Recovery",
+     "status": "current",
+     "text": "Evidence controls make every security decision reviewable and make tampering detectable. Containment limits what a running action can do and stops it on demand. Recovery guarantees that the system can always return to a known-good state.",
+     "note": null,
+     "sections": [
+      "2.9.1 Purpose",
+      "2.9.2 Composition and Operating Parameters",
+      "2.9.3 Test and Acceptance Results",
+      "2.9.4 Version History"
+     ]
+    },
+    {
+     "id": "sec-2-10",
+     "number": "2.10",
+     "title": "Security Requirements and Control Register",
+     "status": "current",
+     "text": "The authoritative control register defines the control families below. This Stage 1 draft gives the family summary; the full row-by-row register, with the true status of each row, is carried in Stage 2.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": []
+    },
+    {
+     "id": "sec-2-11",
+     "number": "2.11",
+     "title": "Framework Alignment",
+     "status": "current",
+     "text": "CIPHER's security practices are aligned with, and mapped to, recognised public frameworks. The mapping is a design and review aid; CIPHER is not certified against, and does not claim compliance with, any of these frameworks.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": []
+    },
+    {
+     "id": "sec-2-12",
+     "number": "2.12",
+     "title": "Known Limitations and Open Decisions",
+     "status": "current",
+     "text": "The overall assessment is unchanged: the design is strong; enforcement is a solid start. Each open item below is a proposal, not an instruction; none is implemented without the Owner's approval of that specific item.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": []
+    }
+   ],
+   "color": "#ffcf7a"
+  },
+  {
+   "id": "part-3",
+   "number": "3",
+   "title": "Cybersecurity and Learning Domain",
+   "status": "revision",
+   "family": "capability",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-4",
+   "number": "4",
+   "title": "System Architecture",
+   "status": "current",
+   "family": "capability",
+   "text": "",
+   "note": null,
+   "chapters": [
+    {
+     "id": "sec-4-1",
+     "number": "4.1",
+     "title": "Component Map",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-2",
+     "number": "4.2",
+     "title": "Conversation Core and Turn Management",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-3",
+     "number": "4.3",
+     "title": "Inference Layer and Model Selection",
+     "status": "current",
+     "text": "Definition. The inference layer is the CIPHER subsystem that interprets each conversational turn, directs it to an on-device model or to an inference provider under privacy, cost and latency rules, streams the generated reply, and handles provider failure, rate limits, daily quotas and spending caps. It reports truthfully which language model answered and when it is operating in degraded mode. This is the single definition of the term in this manual; other chapters refer to it.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": [
+      "4.3.1 Purpose and Definition",
+      "4.3.2 Composition",
+      "4.3.3 Operating Parameters",
+      "4.3.4 Behaviour by State",
+      "4.3.5 Timing and Performance",
+      "4.3.6 Interfaces",
+      "4.3.7 Test and Acceptance Results",
+      "4.3.8 Version History",
+      "4.3.9 Known Limitations and Open Decisions",
+      "4.3.10 Capability Statement"
+     ]
+    },
+    {
+     "id": "sec-4-4",
+     "number": "4.4",
+     "title": "Spoken Output",
+     "status": "current",
+     "text": "This component converts the streamed reply text produced by the inference layer (4.3) into CIPHER's spoken output on the User's Mac. Synthesis runs entirely on the device: no reply text or audio is sent to an external service to be rendered. The component decides what may be spoken, renders it in short pieces with one consistent, owner-chosen sound, and plays it through a paced output path that stops at once on interruption, mute or emergency stop, while keeping the on-screen presence (4.5) and the captions in time with the audio.",
+     "note": null,
+     "sections": [
+      "4.4.1 Purpose",
+      "4.4.2 Composition",
+      "4.4.3 Operating Parameters",
+      "4.4.4 Behaviour by State",
+      "4.4.5 Timing and Performance",
+      "4.4.6 Interfaces",
+      "4.4.7 Test and Acceptance Results",
+      "4.4.8 Version History",
+      "4.4.9 Known Limitations",
+      "4.4.10 Capability Statement"
+     ]
+    },
+    {
+     "id": "sec-4-5",
+     "number": "4.5",
+     "title": "On-Screen Presence",
+     "status": "current",
+     "text": "CIPHER's on-screen presence is a state-driven display: it shows his real runtime state and nothing else. The display expresses state; it never creates it. If he is not thinking, he cannot look like he is. Exactly one form is on screen at a time, and system health is shown only as intensity, never as a change of colour.",
+     "note": "(Detailed implementation - tool and stack names, file names, test figures and recipes - is maintained privately.)",
+     "sections": [
+      "4.5.1 Purpose and Design Principle",
+      "4.5.2 Composition",
+      "4.5.3 Operating Parameters",
+      "4.5.4 Behaviour by State",
+      "4.5.5 Motion and Expression",
+      "4.5.6 Timing and Performance",
+      "4.5.7 Interfaces",
+      "4.5.8 Asset Protection",
+      "4.5.9 Test and Acceptance Results",
+      "4.5.10 Version History",
+      "4.5.11 Known Limitations",
+      "4.5.12 Capability Statement"
+     ]
+    },
+    {
+     "id": "sec-4-6",
+     "number": "4.6",
+     "title": "Computer Assistance",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-7",
+     "number": "4.7",
+     "title": "Memory",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-8",
+     "number": "4.8",
+     "title": "Health Monitoring and Early Detection",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-9",
+     "number": "4.9",
+     "title": "Status and Control Center",
+     "status": "current",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-10",
+     "number": "4.10",
+     "title": "Knowledge and Self-Knowledge",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "sec-4-11",
+     "number": "4.11",
+     "title": "CIPHER Connectome",
+     "status": "current",
+     "text": "The CIPHER Connectome is a read-only, three-dimensional map of CIPHER's own structure. In neuroscience a connectome is the complete wiring map of a nervous system; the CIPHER Connectome applies the idea to CIPHER: each part of the system (identity, security, domain, platform, framework, architecture, governance, operations, history and roadmap) is a node, and each documented relationship is a connection. The map is generated from this document, so it cannot drift from the documented state, and every capability shows its status. It is a separate capability that runs as its own application beside CIPHER and never changes CIPHER.",
+     "note": null,
+     "sections": [
+      "4.11.1 Purpose",
+      "4.11.2 Composition",
+      "4.11.3 Operating Parameters",
+      "4.11.4 Behaviour by State",
+      "4.11.5 Timing and Performance",
+      "4.11.6 Interfaces",
+      "4.11.7 Test and Acceptance Results",
+      "4.11.8 Version History",
+      "4.11.9 Known Limitations",
+      "4.11.10 Capability Statement"
+     ]
+    }
+   ],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-5",
+   "number": "5",
+   "title": "Platform",
+   "status": "revision",
+   "family": "capability",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-6",
+   "number": "6",
+   "title": "Framework and Engineering Method",
+   "status": "revision",
+   "family": "capability",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-7",
+   "number": "7",
+   "title": "Governance and Change Control",
+   "status": "revision",
+   "family": "governance",
+   "text": "In revision (Stage 2). The change-control controls that are part of the security architecture are specified in 2.8.",
+   "note": null,
+   "chapters": [],
+   "color": "#b49cff"
+  },
+  {
+   "id": "part-8",
+   "number": "8",
+   "title": "Operations and Runbooks",
+   "status": "revision",
+   "family": "capability",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-9",
+   "number": "9",
+   "title": "Reconstruction and Disaster Recovery",
+   "status": "revision",
+   "family": "capability",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-10",
+   "number": "10",
+   "title": "History and Evidence",
+   "status": "revision",
+   "family": "history",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#9fb3c8"
+  },
+  {
+   "id": "part-11",
+   "number": "11",
+   "title": "Roadmap",
+   "status": "revision",
+   "family": "capability",
+   "text": "In revision (Stage 2).",
+   "note": null,
+   "chapters": [],
+   "color": "#5fe1ff"
+  },
+  {
+   "id": "part-appendices",
+   "number": "Appendices",
+   "title": "Appendices",
+   "status": "current",
+   "family": "appendix",
+   "text": "",
+   "note": null,
+   "chapters": [
+    {
+     "id": "part-appendix-a",
+     "number": "Appendix A",
+     "title": "Glossary",
+     "status": "current",
+     "text": "",
+     "note": null,
+     "sections": []
+    },
+    {
+     "id": "part-appendix-b",
+     "number": "Appendix B",
+     "title": "Third-Party Components and Licences",
+     "status": "revision",
+     "text": "In revision (Stage 2).",
+     "note": null,
+     "sections": []
+    }
+   ],
+   "color": "#c8d6e6"
+  }
+ ],
+ "blog": {
+  "id": "cybertrails",
+  "number": "CyberTrails",
+  "title": "CyberTrails",
+  "family": "blog",
+  "color": "#ffa04a",
+  "status": "current",
+  "text": "CyberTrails: Mildred Owens",
+  "note": null,
+  "link": "https://medium.com/@cybertrails",
+  "chapters": [
+   {
+    "id": "post-0",
+    "number": "Oct 21",
+    "title": "CIPHER",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/cipher-23f86a9f1140"
+   },
+   {
+    "id": "post-1",
+    "number": "Oct 27",
+    "title": "Beyond the Badge: What Earning CompTIA Security+ Taught Me About Perseverance",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/beyond-the-badge-what-earning-comptia-security-taught-me-about-perseverance-044b2c8fbf17"
+   },
+   {
+    "id": "post-2",
+    "number": "Oct 25",
+    "title": "Five Years of Learning, a 4.00 GPA, Mini Certs and a New Chapter Ahead",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/five-years-of-learning-a-4-00-gpa-mini-certs-and-a-new-chapter-ahead-566670626e8b"
+   },
+   {
+    "id": "post-3",
+    "number": "Oct 13",
+    "title": "Turns Out, Eavesdropping Is Legal — Just Don’t Use a Wiretap!",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/turns-out-eavesdropping-is-legal-just-dont-use-a-wiretap-3998c225f882"
+   },
+   {
+    "id": "post-4",
+    "number": "Oct 13",
+    "title": "Plug & Prey: When Curiosity or Carelessness Compromises Security",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/plug-prey-when-curiosity-or-carelessness-compromises-security-114b19c80f52"
+   },
+   {
+    "id": "post-5",
+    "number": "Oct 13",
+    "title": "Pen vs. Panic: Guess Who Wins?",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/pen-vs-panic-guess-who-wins-9590683ba38a"
+   },
+   {
+    "id": "post-6",
+    "number": "Oct 7",
+    "title": "HTML Injections Part 1: Adding a Vulnerable Code",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/html-injections-part-1-adding-a-vulnerable-code-2dd99f939d9f"
+   },
+   {
+    "id": "post-7",
+    "number": "Mar 4",
+    "title": "The AI Security Paradox",
+    "status": "current",
+    "text": "",
+    "note": null,
+    "sections": [],
+    "link": "https://medium.com/@cybertrails/the-ai-security-paradox-40d016a53b74"
+   }
+  ]
+ }
+}

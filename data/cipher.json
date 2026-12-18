@@ -1,0 +1,37 @@
+{
+  "video": {
+    "width": 992,
+    "height": 1184,
+    "alt": "CIPHER, a glass figure made of blue light, glancing around",
+    "clips": [
+      {
+        "name": "idle1",
+        "webm": "assets/video/cipher_idle1_stacked.webm",
+        "mp4": "assets/video/cipher_idle1_stacked.mp4",
+        "plays": 2
+      },
+      {
+        "name": "idle2",
+        "webm": "assets/video/cipher_idle2_stacked.webm",
+        "mp4": "assets/video/cipher_idle2_stacked.mp4",
+        "plays": 1
+      }
+    ]
+  },
+  "source": "Loy's CIPHER idle clips (sources/CIPHER_IDLE). Frames unaltered; picture and transparency are stacked for cross-browser playback.",
+  "anchors": {
+    "core": [
+      0.5,
+      0.84
+    ]
+  },
+  "streamFrom": "core",
+  "head": {
+    "enabled": false,
+    "model": "models/cipher-head.glb"
+  },
+  "hands": {
+    "enabled": false,
+    "fingertipAnchor": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "profile": "https://medium.com/@cybertrails",
+  "tagline": "CyberTrails: Mildred Owens",
+  "read": "2026-11-06, from the public Medium profile",
+  "articles": [
+    { "title": "CIPHER", "url": "https://medium.com/@cybertrails/cipher-23f86a9f1140", "date": "Oct 21" },
+    { "title": "Beyond the Badge: What Earning CompTIA Security+ Taught Me About Perseverance", "url": "https://medium.com/@cybertrails/beyond-the-badge-what-earning-comptia-security-taught-me-about-perseverance-044b2c8fbf17", "date": "Oct 27" },
+    { "title": "Five Years of Learning, a 4.00 GPA, Mini Certs and a New Chapter Ahead", "url": "https://medium.com/@cybertrails/five-years-of-learning-a-4-00-gpa-mini-certs-and-a-new-chapter-ahead-566670626e8b", "date": "Oct 25" },
+    { "title": "Turns Out, Eavesdropping Is Legal — Just Don’t Use a Wiretap!", "url": "https://medium.com/@cybertrails/turns-out-eavesdropping-is-legal-just-dont-use-a-wiretap-3998c225f882", "date": "Oct 13" },
+    { "title": "Plug & Prey: When Curiosity or Carelessness Compromises Security", "url": "https://medium.com/@cybertrails/plug-prey-when-curiosity-or-carelessness-compromises-security-114b19c80f52", "date": "Oct 13" },
+    { "title": "Pen vs. Panic: Guess Who Wins?", "url": "https://medium.com/@cybertrails/pen-vs-panic-guess-who-wins-9590683ba38a", "date": "Oct 13" },
+    { "title": "HTML Injections Part 1: Adding a Vulnerable Code", "url": "https://medium.com/@cybertrails/html-injections-part-1-adding-a-vulnerable-code-2dd99f939d9f", "date": "Oct 7" },
+    { "title": "The AI Security Paradox", "url": "https://medium.com/@cybertrails/the-ai-security-paradox-40d016a53b74", "date": "Mar 4" }
+  ]
+}

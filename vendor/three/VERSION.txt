@@ -1,0 +1,4 @@
+three.js r170 (git tag r170, commit beab9e845f9e5ae11d648f55b24a0e910b56a85a)
+Source: https://github.com/mrdoob/three.js
+Addons copied unmodified except the 'three' import path.
+08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7  three.module.min.js

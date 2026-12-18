@@ -1,0 +1,39 @@
+/* Shared top menu for CIPHER, Projects, Contact, Videos and Resume (Loy, 2026-12-14): the same glass tabs and animated logo as About, Portfolio, Credentials and Publications.
+   Every size is the plate's own measure (the plate is 1586 wide) scaled by --u, so the tabs sit in the same places and proportions. The look is copied from the plate's painted tabs. */
+.ss-bar { --u: calc(min(100vw, 1586px) / 1586); }
+@media (min-width: 1101px) {
+  .ss-bar { left: 50%; right: auto; width: min(100vw, 1586px); transform: translateX(-50%); padding: 0; display: block; }
+  .ss-brand { position: absolute; left: calc(6 * var(--u)); top: 2px; width: calc(176 * var(--u)); height: calc(176 * var(--u)); display: block; }
+  .ss-brand video { width: 100%; height: 100%; border-radius: 0; display: block; object-fit: cover; mix-blend-mode: screen; pointer-events: none;
+    -webkit-mask-image: radial-gradient(circle at 50% 47%, #000 52%, transparent 70%); mask-image: radial-gradient(circle at 50% 47%, #000 52%, transparent 70%); }
+  .ss-nav { display: block; position: absolute; inset: 0; padding: 0; gap: 0; background: none; border: 0; box-shadow: none; pointer-events: none; }
+  .ss-nav a { pointer-events: auto; position: absolute; top: calc((72px - 35 * var(--u)) / 2); height: calc(35 * var(--u)); padding: 0; display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+    border-radius: calc(10 * var(--u)); font: 400 max(11.5px, calc(15 * var(--u)))/1 var(--serif); letter-spacing: .03em; text-transform: uppercase; color: rgba(236, 243, 251, .92); white-space: nowrap;
+    background: linear-gradient(180deg, rgba(16, 58, 104, .42) 0%, rgba(1, 22, 50, .7) 100%); border: 1px solid rgba(140, 190, 235, .55); border-bottom-color: rgba(160, 210, 242, .85);
+    box-shadow: inset 0 1px 0 rgba(180, 215, 245, .32), inset 0 -6px 10px -6px rgba(110, 170, 225, .4), 0 4px 10px rgba(0, 8, 30, .35);
+    transition: transform .18s ease, color .18s ease, box-shadow .18s ease, background .18s ease; }
+  .ss-nav a:hover, .ss-nav a:focus-visible { transform: translateY(-1px); color: #fff; outline: none; background: linear-gradient(180deg, rgba(40, 105, 170, .5) 0%, rgba(4, 34, 72, .72) 100%); }
+  .ss-nav a:focus-visible { box-shadow: 0 0 0 2px rgba(225, 238, 255, .75); }
+  .ss-nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px rgba(150, 215, 255, .6); border: 1.5px solid rgba(205, 240, 255, .95);
+    background: radial-gradient(ellipse 62% 70% at 50% 108%, rgba(90, 236, 253, .9), rgba(90, 236, 253, 0) 72%), linear-gradient(180deg, rgba(22, 124, 238, .92), rgba(4, 88, 190, .96));
+    box-shadow: 0 0 16px rgba(40, 150, 255, .6), 0 6px 14px rgba(20, 120, 255, .35), inset 0 1px 0 rgba(255, 255, 255, .7); }
+  .ss-nav a[href="about.html"] { left: calc(472 * var(--u)); width: calc(111 * var(--u)); }
+  .ss-nav a[href="portfolio.html"] { left: calc(621 * var(--u)); width: calc(145 * var(--u)); }
+  .ss-nav a[href="cipher.html"] { left: calc(804 * var(--u)); width: calc(102 * var(--u)); }
+  .ss-nav a[href="projects.html"] { left: calc(944 * var(--u)); width: calc(116 * var(--u)); }
+  .ss-nav a[href="credentials.html"] { left: calc(1098 * var(--u)); width: calc(130 * var(--u)); }
+  .ss-nav a[href="publications.html"] { left: calc(1266 * var(--u)); width: calc(147 * var(--u)); }
+  .ss-nav a[href="contact.html"] { left: calc(1451 * var(--u)); width: calc(108 * var(--u)); }
+  .ss-nav a[href="videos.html"], .ss-nav a[href="resume.html"], .ss-nav .ss-nav-extra { display: none; }   /* like the plates: seven tabs on a computer; Videos and Resume are in the phone menu */
+  .ss-right { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .ss-nav a { transition: none; } }
+/* phones and tablets: the logo is the plates' phone size, and the opened menu uses the same glass tabs */
+@media (max-width: 1100px) {
+  .ss-brand { display: block; width: 84px; height: 84px; margin-left: -6px; }
+  .ss-brand video { width: 100%; height: 100%; border-radius: 0; display: block; object-fit: cover; mix-blend-mode: screen; pointer-events: none;
+    -webkit-mask-image: radial-gradient(circle at 50% 47%, #000 52%, transparent 70%); mask-image: radial-gradient(circle at 50% 47%, #000 52%, transparent 70%); }
+  body.ss-menu-open .ss-nav a { background: linear-gradient(180deg, rgba(16, 58, 104, .5) 0%, rgba(1, 22, 50, .75) 100%); border: 1px solid rgba(140, 190, 235, .55); font-family: var(--serif); text-transform: uppercase; letter-spacing: .06em; font-size: 16px; }
+  body.ss-menu-open .ss-nav a[aria-current="page"] { border: 1.5px solid rgba(205, 240, 255, .95); box-shadow: 0 0 14px rgba(40, 150, 255, .5), inset 0 1px 0 rgba(255, 255, 255, .6);
+    background: radial-gradient(ellipse 62% 70% at 50% 108%, rgba(90, 236, 253, .8), rgba(90, 236, 253, 0) 72%), linear-gradient(180deg, rgba(22, 124, 238, .9), rgba(4, 88, 190, .94)); }
+}

@@ -1,0 +1,4 @@
+# Cloudflare Pages project for the CyberTrails site (static, no build step).
+name = "cybertrails"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "."

@@ -1,0 +1,32 @@
+/* CIPHER page: "Building now / Testing now" glass cards, and the smaller 4-across "Keep exploring" row (computer first, phones stack) */
+.gridnow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.mini.now.porc { padding: 22px 20px 20px; min-height: 236px; box-sizing: border-box; display: flex; flex-direction: column; }
+.now .no { display: flex; align-items: center; gap: 8px; font: 600 11px/1 var(--mono); letter-spacing: .16em; }
+.now .dot { width: 7px; height: 7px; border-radius: 50%; background: #2a6fd6; animation: nowBreath 3.8s ease-in-out infinite; }
+.now h3 { margin: 14px 0 0; font: 400 19.5px/1.25 var(--serif); }
+.now p { margin: 8px 0 0; font-size: 14px; line-height: 1.5; }
+.now .dom { margin-top: 10px; font: 500 10.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #1f4f8c; opacity: .8; }
+.now .rail { margin-top: auto; padding-top: 18px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.now .rail span { padding-top: 8px; border-top: 2px solid rgba(31,79,140,.22); font: 500 9.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #1f4f8c; opacity: .45; }
+.now .rail span.done { border-top-color: #2a6fd6; opacity: .85; }
+.now .rail span.cur { border-top-color: #2a6fd6; opacity: 1; font-weight: 700; animation: nowBreath 3.8s ease-in-out infinite; }
+@keyframes nowBreath { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+.now .rail span.cur { animation-name: nowRail; } @keyframes nowRail { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+
+/* Keep exploring: four across on the computer */
+.grid3.grid4 { grid-template-columns: repeat(4, 1fr); gap: 16px; row-gap: 16px; }
+.grid4 .card { padding: 8px 8px 18px; border-radius: 18px; }
+.grid4 .card .pic { height: 128px; border-radius: 12px; }
+.grid4 .card .in { padding: 14px 10px 0; }
+.grid4 .card .in .label { font-size: 11px; letter-spacing: .06em; min-height: 46px; -webkit-line-clamp: 3; }
+.grid4 .card h3 { font-size: 16.5px; line-height: 1.3; min-height: 64px; margin-top: 10px; }
+
+@media (max-width: 1100px) { .gridnow, .grid3.grid4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .gridnow, .grid3.grid4 { grid-template-columns: 1fr; }
+  .mini.now.porc { min-height: 0; }
+  .grid4 .card .pic { height: 190px; }
+  .grid4 .card .in .label { font-size: 13px; min-height: 0; }
+  .grid4 .card h3 { font-size: 20px; min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .now .dot, .now .rail span.cur { animation: none; } }

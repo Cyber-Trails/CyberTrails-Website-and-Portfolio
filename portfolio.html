@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio · Mildred Owens</title>
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Mildred Owens: cybersecurity graduate, AI systems builder and technical creator. Degree, certifications and selected projects.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CyberTrails">
+<meta property="og:title" content="Portfolio · Mildred Owens">
+<meta property="og:description" content="Mildred Owens: cybersecurity graduate, AI systems builder and technical creator. Degree, certifications and selected projects.">
+<meta property="og:url" content="https://cybertrails.tech/portfolio">
+<meta property="og:image" content="https://cybertrails.tech/assets/og/og-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Portfolio · Mildred Owens">
+<meta name="twitter:description" content="Mildred Owens: cybersecurity graduate, AI systems builder and technical creator. Degree, certifications and selected projects.">
+<meta name="twitter:image" content="https://cybertrails.tech/assets/og/og-portfolio.jpg">
+<meta name="theme-color" content="#031126">
+<link rel="preload" as="image" href="assets/portfolio/plate/stage-empty.webp">
+<link rel="stylesheet" href="src/portfolio/portfolio-plate.css?v=20261215c">
+<link rel="stylesheet" href="src/portfolio/portfolio-depth.css?v=20261215c">
+<script type="module" src="src/portfolio/portfolio-plate.js?v=20261218"></script>
+<script type="module" src="src/motion.js"></script>
+</head>
+<body class="pp">
+<a class="skip-link" href="#pp-stage">Skip to content</a>
+<div class="pp-backdrop" aria-hidden="true"></div>
+<canvas class="pp-mesh" id="pp-mesh" aria-hidden="true"></canvas>
+<div class="pp-scene" id="pp-scene">
+<div class="pp-stage" id="pp-stage" tabindex="-1">
+  <img class="pp-plate" src="assets/portfolio/plate/stage-empty.webp" alt="" width="1586" height="992">
+  <canvas class="pp-fx" id="pp-fx" width="1586" height="992" aria-hidden="true"></canvas>
+
+  <!-- depth opening: far space, the big name, light between, her photo in front, a soft shadow under her -->
+  <div class="pp-hero" id="pp-hero">
+    <div class="pp-h-glow" aria-hidden="true"></div>
+    <h1 class="pp-bigname" id="pp-name"><span>Mildred</span> <span>Owens</span></h1>
+    <div class="pp-h-light" aria-hidden="true"></div>
+    <div class="pp-floor" aria-hidden="true"></div>
+    <img class="pp-portrait" id="pp-portrait" src="assets/portfolio/portrait/portrait-cutout.webp" alt="Portrait of Mildred Owens" width="1024" height="1024">
+    <button type="button" class="pp-tilt" id="pp-tilt" hidden>Tap to turn on tilt</button>
+  </div>
+  <img class="pp-bandglass" id="pp-bandglass" src="assets/portfolio/plate/band-front-left.webp" alt="">
+
+  <a class="pp-emblem" id="pp-emblem" href="index.html" aria-label="CyberTrails home"><video aria-hidden="true" autoplay muted loop playsinline preload="auto" poster="assets/portfolio/brand/cybertrails-emblem-poster.webp"><source src="assets/portfolio/brand/cybertrails-emblem.webm" type="video/webm"><source src="assets/portfolio/brand/cybertrails-emblem.mp4" type="video/mp4"></video></a>
+  <button type="button" class="pp-menu" id="pp-menu" aria-expanded="false" aria-controls="pp-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+  <nav aria-label="Primary"><ul class="pp-nav" id="pp-nav">
+    <li><a href="about.html">About</a></li>
+    <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+    <li><a href="cipher.html">CIPHER</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="credentials.html">Credentials</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li class="pp-mo"><a href="videos.html">Videos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul></nav>
+
+  <main>
+    <section class="pp-identity" aria-label="About Mildred Owens">
+      <p class="pp-descriptor">Cybersecurity Graduate <span aria-hidden="true">•</span> AI Systems Builder <span aria-hidden="true">•</span> Technical Creator</p>
+      <p class="pp-statement">I explore cybersecurity, intelligent systems, and human-centered technology through hands-on projects, research, writing, and continuous learning.</p>
+    </section>
+    <div class="pp-actions" id="pp-actions">
+      <a href="resume.html" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z M14 3v4h4 M9.5 12h6 M9.5 15.5h6"/></svg>Resume</a>
+      <a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z M3.5 7l8.5 6.5L20.5 7"/></svg>Contact</a>
+    </div>
+    <a class="pp-creds" id="pp-creds" href="credentials.html" aria-label="Credentials: B.S. Cybersecurity and Networking, summa cum laude, 4.00 GPA; CompTIA Security+ SY0-701; ISC2 Certified in Cybersecurity; Microsoft Cybersecurity Analyst Professional Certificate"></a>
+    <section aria-label="Selected work" aria-roledescription="carousel">
+      <ul class="pp-work" id="pp-work"></ul>
+      <button type="button" class="pp-arrow prev" id="pp-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="pp-arrow next" id="pp-next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <p class="pp-counter" id="pp-counter" aria-hidden="true"></p>
+      <p class="pp-sr" id="pp-live" aria-live="polite"></p>
+    </section>
+    <svg class="pp-threads" id="pp-threads" viewBox="0 0 1586 992" aria-hidden="true"></svg>
+    <section aria-label="Strengths"><ul class="pp-strengths" id="pp-strengths"></ul></section>
+    <a class="pp-more" id="pp-more" href="#pp-list">All projects <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+    <a class="pp-more pp-git" id="pp-git" href="https://github.com/Cyber-Trails" target="_blank" rel="noopener" aria-label="GitHub: my other projects (opens in a new tab)">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+  </main>
+</div>
+</div>
+
+<!-- every project, one tap away -->
+<section class="pp-list" id="pp-list" aria-labelledby="pp-list-h">
+  <h2 id="pp-list-h">All projects</h2>
+  <p class="pp-list-sub">Open a project page, or look through its slides.</p>
+  <ul class="pp-rows" id="pp-rows"></ul>
+</section>
+<footer class="pp-foot"><p>© 2026 Mildred Owens · All rights reserved.</p></footer>
+
+<!-- slide viewer: a plain full-screen layer (no blur or blend behind it), made to work in iPhone Safari -->
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pv-title" hidden>
+  <header class="pv-head">
+    <h2 id="pv-title"></h2>
+    <button type="button" class="pv-close" id="pv-close" aria-label="Close slides"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Close</span></button>
+  </header>
+  <div class="pv-view" id="pv-view">
+    <img class="pv-img" id="pv-img" alt="" draggable="false" decoding="async">
+    <p class="pv-status" id="pv-status" role="status"></p>
+    <div class="pv-soon" id="pv-soon"></div>
+  </div>
+  <div class="pv-bar" id="pv-bar">
+    <button type="button" class="pv-nav" id="pv-prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <span class="pv-count" id="pv-count" aria-live="polite"></span>
+    <button type="button" class="pv-nav" id="pv-next" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <a class="pv-page" id="pv-page" href="projects.html">Open the project page</a>
+</div>
+</body>
+</html>

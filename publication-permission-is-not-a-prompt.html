@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Permission Is Not a Prompt · Mildred Owens</title>
+<meta name="description" content="How CIPHER P1 handles approval, and the gap my own test found">
+
+<meta name="author" content="Mildred Owens">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://cybertrails.tech/publication-permission-is-not-a-prompt.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CyberTrails">
+<meta property="og:title" content="Permission Is Not a Prompt">
+<meta property="og:description" content="How CIPHER P1 handles approval, and the gap my own test found">
+<meta property="og:url" content="https://cybertrails.tech/publication-permission-is-not-a-prompt.html">
+<meta property="og:image" content="https://cybertrails.tech/assets/publications/permission-is-not-a-prompt-cover.webp">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="Mildred Owens">
+<meta property="article:section" content="AI Security and OWASP: Proving AI Wrong">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Permission Is Not a Prompt">
+<meta name="twitter:description" content="How CIPHER P1 handles approval, and the gap my own test found">
+<meta name="twitter:image" content="https://cybertrails.tech/assets/publications/permission-is-not-a-prompt-cover.webp">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#031126">
+<link rel="preload" as="image" href="assets/portfolio/plate/stage-publications.webp">
+<link rel="stylesheet" href="src/portfolio/portfolio-plate.css">
+<link rel="stylesheet" href="src/portfolio/portfolio-depth.css">
+<link rel="stylesheet" href="src/publications/publications-stage.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Permission Is Not a Prompt","description":"How CIPHER P1 handles approval, and the gap my own test found","datePublished":"2026-11-30","dateModified":"2026-11-30","inLanguage":"en","image":"https://cybertrails.tech/assets/publications/permission-is-not-a-prompt-cover.webp","url":"https://cybertrails.tech/publication-permission-is-not-a-prompt.html","mainEntityOfPage":"https://cybertrails.tech/publication-permission-is-not-a-prompt.html","articleSection":"AI Security and OWASP: Proving AI Wrong","author":{"@type":"Person","name":"Mildred Owens","url":"https://cybertrails.tech/about.html"},"publisher":{"@type":"Organization","name":"CyberTrails","url":"https://cybertrails.tech"},"sameAs":["https://medium.com/@cybertrails/permission-is-not-a-prompt-b0480b17e8a1"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybertrails.tech/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://cybertrails.tech/publications.html"},{"@type":"ListItem","position":3,"name":"Permission Is Not a Prompt","item":"https://cybertrails.tech/publication-permission-is-not-a-prompt.html"}]}]}</script>
+<script type="module" src="src/publications/publications-stage.js"></script>
+<script type="module" src="src/motion.js"></script>
+</head>
+<body class="pp pb">
+<a class="skip-link" href="#pb-reader">Skip to the article</a>
+<div class="pp-backdrop" aria-hidden="true"></div>
+<canvas class="pp-mesh" id="pp-mesh" aria-hidden="true"></canvas>
+<div class="pp-scene" id="pp-scene">
+<div class="pp-stage" id="pp-stage" tabindex="-1">
+  <img class="pp-plate" src="assets/portfolio/plate/stage-publications.webp" alt="" width="1586" height="992">
+  <canvas class="pp-fx" id="pp-fx" width="1586" height="992" aria-hidden="true"></canvas>
+  <a class="pp-emblem" id="pp-emblem" href="index.html" aria-label="CyberTrails home"><video aria-hidden="true" autoplay muted loop playsinline preload="auto" poster="assets/portfolio/brand/cybertrails-emblem-poster.webp"><source src="assets/portfolio/brand/cybertrails-emblem.webm" type="video/webm"><source src="assets/portfolio/brand/cybertrails-emblem.mp4" type="video/mp4"></video></a>
+  <button type="button" class="pp-menu" id="pp-menu" aria-expanded="false" aria-controls="pp-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+  <nav aria-label="Primary"><ul class="pp-nav" id="pp-nav">
+    <li><a href="about.html">About</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="cipher.html">CIPHER</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="credentials.html">Credentials</a></li>
+    <li><a href="publications.html" aria-current="page">Publications</a></li>
+    <li class="pp-mo"><a href="videos.html">Videos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul></nav>
+  <div class="pp-actions" id="pp-actions">
+    <a href="resume.html" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z M14 3v4h4 M9.5 12h6 M9.5 15.5h6"/></svg>Resume</a>
+    <a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z M3.5 7l8.5 6.5L20.5 7"/></svg>Contact</a>
+  </div>
+</div>
+</div>
+
+<main class="pb-main" id="main">
+  <p class="pb-title">Publications</p>
+  <section class="pb-reader" id="pb-reader" aria-label="Reading box">
+    <article class="pb-art" id="pb-art" data-id="permission-is-not-a-prompt" aria-labelledby="pb-title">
+  <div class="pb-side">
+    <figure class="pb-cover"><img src="assets/publications/permission-is-not-a-prompt-cover.webp" alt="" width="1100" height="377" decoding="async"></figure>
+    <p class="pb-cat">AI Security and OWASP: Proving AI Wrong</p>
+    <h1 class="pb-h" id="pb-title">Permission Is Not a Prompt</h1>
+    <p class="pb-by">Mildred Owens · <time datetime="2026-11-30">Nov 30, 2026</time></p>
+    
+    
+    <a class="gp pb-med" href="https://medium.com/@cybertrails/permission-is-not-a-prompt-b0480b17e8a1" target="_blank" rel="noopener">Read on Medium <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+  </div>
+  <div class="pb-body" id="pb-body" tabindex="0" role="region" aria-label="Permission Is Not a Prompt, article text"><p>Most AI assistants treat a yes as the end of the conversation. The user says yes, the system acts. I built CIPHER P1 on a different idea: a yes is not a feeling or a phrase. It is a piece of authority, and authority has to be bound, scoped, and limited in time, or it can be reused by anyone, including by the assistant itself.</p><p>That sounds tidy on paper. So I tested it, and the test found a real hole in my own design. This article is about that test.</p><p>Why did I ask for a test? I was noticing cracks upon cracks and I was spending hours in repairs, and falling into bigger holes. The backup said verified when it was not. The rotation deleted before it checked. It kept the unverified copy as your rollback and deleted a snapshot, which was the last one on record as good. A result with failures was called a pass. My GUARD1 reported to me as passing, with 3763 passed and 2 failed in the same breath. Verified: I read the report and the chat. There were rules credited to me that nobody had traced to a source. About 27 quotes in my rulebook presented as my words exist only inside a chat’s summary of an earlier conversation. My coder kept jumping the gun on every idea that I wrote and asked for. The checking tool itself was never checked. The chat whose whole job was continuity had not tested its own continuity until my question found it.</p><h3>The rule</h3><p>Intelligence proposes. Authority belongs to me. Execution is governed by controls that are independent of both. CIPHER can suggest an action, explain it, and prepare it, but the permission to carry it out has to come from me, for that action, right now. Permission is not a prompt, and a clever prompt can never stand in for it.</p><p>In engineering terms that means four properties. An approval is bound to the exact action it was given for, so a changed action is refused. An approval is single use, so a replayed approval is refused. Checking a permission and using a permission are separate steps. And approvals expire.</p><h3>The test</h3><p>I ran an approval test against the live system and read the result myself. Twenty-five checks passed. A changed action was refused. A replayed approval was refused. The higher-risk approvals expired on a short clock, as designed.</p><figure><img src="assets/publications/permission-is-not-a-prompt/01.png" alt="" loading="lazy"><figcaption><em>Exhibit A. The live approval test, as reported. Time values withheld.</em></figcaption></figure><p>Then came the line I did not want to read, and the one I am proudest of publishing. The test also showed one real gap: the everyday spoken yes had no time limit. A casual "yes" given in the morning would still have been a valid approval at night. The higher-risk approvals were protected. The ordinary one was not.</p><p>Nobody had attacked it. No outside researcher found it. My own test found it because I wrote the test to ask the uncomfortable question: how long does a yes stay alive?</p><h3>The fix, and the proof</h3><p>Claude Code built the fix, a short validity window on the spoken yes, and wrote the tests with it. I did not want a fix that merely looked right, so the tests had to fail without it. They did. With only the supporting constants in place and the logic missing, fourteen cases failed, including all six action kinds approved late. With the fix, all eleven new tests, thirty cases in total, passed.</p><figure><img src="assets/publications/permission-is-not-a-prompt/02.png" alt="" loading="lazy"><figcaption><em>Exhibit B. The new tests and what happened without the fix. Paths and test names withheld.</em></figcaption></figure><p>Then the full suite ran against the candidate: 4022 passed, 143 skipped, 12 expected failures, 0 failed. A reviewer pass found no critical or important issues, and every deliberate mutation of the fix was caught by a test.</p><figure><img src="assets/publications/permission-is-not-a-prompt/03.png" alt="" loading="lazy"><figcaption><em>Exhibit C. The integration check record. Hashes, paths and status details withheld.</em></figcaption></figure><h3>What this does and does not prove</h3><p>I want to be exact, because exactness is the point. Passing tests in a candidate build prove the logic works under the cases I thought to write. They do not prove the change is running on my live system, and they do not replace my own acceptance of it. Those are separate steps, and I do them myself.</p><p>The tests also say nothing about attacks I have not imagined. They show that a specific, real weakness was found, closed, and checked by something that would have noticed if it were still open.</p><h3>Why I publish the gap</h3><p>A security claim with no failure in its history is a claim I would not trust either. I would rather show a developer a weakness that was found by testing, fixed with evidence, and bounded honestly. Showing the proof that I ran the test is not a vulnerability. It is the strength.</p><p>The principle underneath stays the same: security serves the owner's authority, using the least restrictive control that actually works. I do not want a system that nags me. I want one that cannot be talked into acting without me.</p><h3>Credits</h3><p>CIPHER P1 is built with Claude Code from Anthropic, which writes and tests the code and helps with engineering decisions. ChatGPT from OpenAI has been my thinking partner from the start, and Gemini from Google helped me word instructions. The decisions, and the final yes, are mine.</p><p>© 2026 Mildred Owens (CyberTrails). All rights reserved.</p>
+    <div class="pb-end"><p>This story is on Medium. Please follow CyberTrails there and give it a clap.</p><a class="gp pb-med" href="https://medium.com/@cybertrails/permission-is-not-a-prompt-b0480b17e8a1" target="_blank" rel="noopener">Read on Medium <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a></div>
+  </div></article>
+  </section>
+
+  <section aria-labelledby="pb-rail-h">
+    <h2 class="pb-h2" id="pb-rail-h">All publications</h2>
+    <div class="pb-rail" role="region" aria-roledescription="carousel" aria-label="All publications">
+      <button type="button" class="pb-arrow prev" id="pb-prev" aria-label="Previous publications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="pb-track" id="pb-track"><ul class="pb-set" aria-label="All publications"><li><a class="pb-card" href="publications.html" data-id="intelligence-is-not-permission">
+  <span class="pb-ci"><img src="assets/publications/intelligence-is-not-permission-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">AI Security and OWASP: Proving AI Wrong</span><span class="pb-cn">Intelligence Is Not Permission: Closing CIPHER’s Security Gaps</span><time datetime="2026-12-07">Dec 7, 2026</time></span></a></li><li><a class="pb-card" href="publication-breaking-the-loop.html" data-id="breaking-the-loop">
+  <span class="pb-ci"><img src="assets/publications/breaking-the-loop-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">CIPHER</span><span class="pb-cn">Breaking the Loop: A Lesson in Root Cause Analysis and Disaster Recovery Logic</span><time datetime="2026-12-07">Dec 7, 2026</time></span></a></li><li><a class="pb-card" href="publication-when-a-backup-is-not-a-recovery-strategy.html" data-id="when-a-backup-is-not-a-recovery-strategy">
+  <span class="pb-ci"><img src="assets/publications/when-a-backup-is-not-a-recovery-strategy-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">CIPHER</span><span class="pb-cn">When A Backup Is Not a Recovery Strategy</span><time datetime="2026-12-07">Dec 7, 2026</time></span></a></li><li><a class="pb-card" href="publication-q-day-disclosure.html" data-id="q-day-disclosure">
+  <span class="pb-ci"><img src="assets/publications/q-day-disclosure-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">Cryptography and Trust</span><span class="pb-cn">Q-Day Disclosure: The Day We Discover What Trust Was Built On</span><time datetime="2026-11-30">Nov 30, 2026</time></span></a></li><li><a class="pb-card" href="publication-permission-is-not-a-prompt.html" data-id="permission-is-not-a-prompt">
+  <span class="pb-ci"><img src="assets/publications/permission-is-not-a-prompt-card.webp" alt="" width="520" height="178" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">AI Security and OWASP: Proving AI Wrong</span><span class="pb-cn">Permission Is Not a Prompt</span><time datetime="2026-11-30">Nov 30, 2026</time></span></a></li><li><a class="pb-card" href="publication-prompt-injection.html" data-id="prompt-injection">
+  <span class="pb-ci"><img src="assets/publications/prompt-injection-card.webp" alt="" width="520" height="256" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">AI Security and OWASP: Proving AI Wrong</span><span class="pb-cn">Prompt Injection Fails Attempt Against Cipher AI’s Security Controls</span><time datetime="2026-11-12">Nov 12, 2026</time></span></a></li><li><a class="pb-card" href="publication-identity-disruption.html" data-id="identity-disruption">
+  <span class="pb-ci"><img src="assets/publications/identity-disruption-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">CIPHER</span><span class="pb-cn">Identity Is the Disruption: Reflections on AI, CIPHER, and Human Potential</span><time datetime="2026-11-08">Nov 8, 2026</time></span></a></li><li><a class="pb-card" href="publication-beyond-the-badge.html" data-id="beyond-the-badge">
+  <span class="pb-ci"><img src="assets/publications/beyond-the-badge-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">Career and Certifications</span><span class="pb-cn">Beyond the Badge: What Earning CompTIA Security+ Taught Me About Perseverance</span><time datetime="2026-10-27">Oct 27, 2026</time></span></a></li><li><a class="pb-card" href="publication-five-years.html" data-id="five-years">
+  <span class="pb-ci"><img src="assets/publications/five-years-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">Career and Certifications</span><span class="pb-cn">Running the race to win all the way to the end</span><time datetime="2026-10-25">Oct 25, 2026</time></span></a></li><li><a class="pb-card" href="publication-cipher.html" data-id="cipher">
+  <span class="pb-ci"><img src="assets/publications/cipher-card.webp" alt="" width="520" height="390" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">CIPHER</span><span class="pb-cn">CIPHER</span><time datetime="2026-10-21">Oct 21, 2026</time></span></a></li><li><a class="pb-card" href="publication-pen-vs-panic.html" data-id="pen-vs-panic">
+  <span class="pb-ci"><img src="assets/publications/pen-vs-panic-card.webp" alt="" width="520" height="467" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">Security Awareness</span><span class="pb-cn">Pen vs. Panic: Guess Who Wins?</span><time datetime="2026-10-13">Oct 13, 2026</time></span></a></li><li><a class="pb-card" href="publication-html-injections-1.html" data-id="html-injections-1">
+  <span class="pb-ci"><img src="assets/publications/html-injections-1-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">AI Security and OWASP: Proving AI Wrong</span><span class="pb-cn">HTML Injections : Adding a Vulnerable Code</span><time datetime="2026-10-07">Oct 7, 2026</time></span></a></li><li><a class="pb-card" href="publication-ai-security-paradox.html" data-id="ai-security-paradox">
+  <span class="pb-ci"><img src="assets/publications/ai-security-paradox-card.webp" alt="" width="520" height="293" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">AI Security and OWASP: Proving AI Wrong</span><span class="pb-cn">The AI Security Paradox</span><time datetime="2026-03-04">Mar 4, 2026</time></span></a></li><li><a class="pb-card" href="publication-eavesdropping.html" data-id="eavesdropping">
+  <span class="pb-ci"><img src="assets/publications/eavesdropping-card.webp" alt="" width="520" height="265" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">Security Awareness</span><span class="pb-cn">Turns Out, Eavesdropping Is Legal — Just Don’t Use a Wiretap!</span><time datetime="2025-06-03">Jun 3, 2025</time></span></a></li><li><a class="pb-card" href="publication-plug-and-prey.html" data-id="plug-and-prey">
+  <span class="pb-ci"><img src="assets/publications/plug-and-prey-card.webp" alt="" width="520" height="297" loading="lazy" decoding="async"></span>
+  <span class="pb-ct"><span class="pb-ck">Security Awareness</span><span class="pb-cn">Plug &amp; Prey: When Curiosity or Carelessness Compromises Security</span><time datetime="2025-05-07">May 7, 2025</time></span></a></li></ul></div>
+      <button type="button" class="pb-arrow next" id="pb-next" aria-label="Next publications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section class="pb-list" aria-labelledby="pb-list-h">
+    <h2 class="pb-h2" id="pb-list-h">Browse by topic</h2>
+    <div id="pb-groups"><section class="pb-group" aria-labelledby="pb-g-cipher"><h3 id="pb-g-cipher">CIPHER</h3><p class="pb-gs">The story of building CIPHER, a security-first AI assistant.</p>
+  <ul class="pp-rows"><li class="pp-row"><a class="pp-row-main" href="publication-breaking-the-loop.html" data-id="breaking-the-loop"><span class="pp-row-img"><img src="assets/publications/breaking-the-loop-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Breaking the Loop: A Lesson in Root Cause Analysis and Disaster Recovery Logic</b><em>Dec 7, 2026 · #RootCauseAnalysis #DisasterRecovery #ProblemSolving</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-when-a-backup-is-not-a-recovery-strategy.html" data-id="when-a-backup-is-not-a-recovery-strategy"><span class="pp-row-img"><img src="assets/publications/when-a-backup-is-not-a-recovery-strategy-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>When A Backup Is Not a Recovery Strategy</b><em>Dec 7, 2026</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-identity-disruption.html" data-id="identity-disruption"><span class="pp-row-img"><img src="assets/publications/identity-disruption-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Identity Is the Disruption: Reflections on AI, CIPHER, and Human Potential</b><em>Nov 8, 2026 · #CIPHER #Identity #HumanPotential</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-cipher.html" data-id="cipher"><span class="pp-row-img"><img src="assets/publications/cipher-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>CIPHER</b><em>Oct 21, 2026 · #CIPHER #AIAssistant #SecurityFirst</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li></ul></section><section class="pb-group" aria-labelledby="pb-g-ai"><h3 id="pb-g-ai">AI Security and OWASP: Proving AI Wrong</h3><p class="pb-gs">Testing AI and web security claims against real evidence.</p>
+  <ul class="pp-rows"><li class="pp-row"><a class="pp-row-main" href="publications.html" data-id="intelligence-is-not-permission"><span class="pp-row-img"><img src="assets/publications/intelligence-is-not-permission-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Intelligence Is Not Permission: Closing CIPHER’s Security Gaps</b><em>Dec 7, 2026</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-permission-is-not-a-prompt.html" data-id="permission-is-not-a-prompt"><span class="pp-row-img"><img src="assets/publications/permission-is-not-a-prompt-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Permission Is Not a Prompt</b><em>Nov 30, 2026</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-prompt-injection.html" data-id="prompt-injection"><span class="pp-row-img"><img src="assets/publications/prompt-injection-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Prompt Injection Fails Attempt Against Cipher AI’s Security Controls</b><em>Nov 12, 2026 · #PromptInjection #OWASP #LLMSecurity</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-html-injections-1.html" data-id="html-injections-1"><span class="pp-row-img"><img src="assets/publications/html-injections-1-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>HTML Injections : Adding a Vulnerable Code</b><em>Oct 7, 2026 · #HTMLInjection #WebSecurity #PHP</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-ai-security-paradox.html" data-id="ai-security-paradox"><span class="pp-row-img"><img src="assets/publications/ai-security-paradox-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>The AI Security Paradox</b><em>Mar 4, 2026 · #AISecurity #Cybersecurity #AIThreats</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li></ul></section><section class="pb-group" aria-labelledby="pb-g-crypto"><h3 id="pb-g-crypto">Cryptography and Trust</h3><p class="pb-gs">How digital trust is built, and what the quantum era means for it.</p>
+  <ul class="pp-rows"><li class="pp-row"><a class="pp-row-main" href="publication-q-day-disclosure.html" data-id="q-day-disclosure"><span class="pp-row-img"><img src="assets/publications/q-day-disclosure-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Q-Day Disclosure: The Day We Discover What Trust Was Built On</b><em>Nov 30, 2026 · #ArtificialIntelligence #AI</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li></ul></section><section class="pb-group" aria-labelledby="pb-g-aware"><h3 id="pb-g-aware">Security Awareness</h3><p class="pb-gs">Everyday security lessons, the law and social engineering.</p>
+  <ul class="pp-rows"><li class="pp-row"><a class="pp-row-main" href="publication-pen-vs-panic.html" data-id="pen-vs-panic"><span class="pp-row-img"><img src="assets/publications/pen-vs-panic-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Pen vs. Panic: Guess Who Wins?</b><em>Oct 13, 2026 · #Cybersecurity #KidlinsLaw #ProblemSolving</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-eavesdropping.html" data-id="eavesdropping"><span class="pp-row-img"><img src="assets/publications/eavesdropping-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Turns Out, Eavesdropping Is Legal — Just Don’t Use a Wiretap!</b><em>Jun 3, 2025 · #Privacy #Wiretap #SecurityLaw</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-plug-and-prey.html" data-id="plug-and-prey"><span class="pp-row-img"><img src="assets/publications/plug-and-prey-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Plug &amp; Prey: When Curiosity or Carelessness Compromises Security</b><em>May 7, 2025 · #SocialEngineering #USB #SecurityAwareness</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li></ul></section><section class="pb-group" aria-labelledby="pb-g-career"><h3 id="pb-g-career">Career and Certifications</h3><p class="pb-gs">Learning, certifications and the road into cybersecurity.</p>
+  <ul class="pp-rows"><li class="pp-row"><a class="pp-row-main" href="publication-beyond-the-badge.html" data-id="beyond-the-badge"><span class="pp-row-img"><img src="assets/publications/beyond-the-badge-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Beyond the Badge: What Earning CompTIA Security+ Taught Me About Perseverance</b><em>Oct 27, 2026 · #CompTIASecurityPlus #Certification #Perseverance</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li><li class="pp-row"><a class="pp-row-main" href="publication-five-years.html" data-id="five-years"><span class="pp-row-img"><img src="assets/publications/five-years-card.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+    <span class="pp-row-text"><b>Running the race to win all the way to the end</b><em>Oct 25, 2026 · #Cybersecurity #DeVry #Graduation</em></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li></ul></section></div>
+  </section>
+  <p class="pb-note">All stories are also on <a href="https://medium.com/@cybertrails" target="_blank" rel="noopener"><u>CyberTrails on Medium</u></a>.</p>
+</main>
+<footer class="pp-foot"><p>© 2026 Mildred Owens · All rights reserved.</p></footer>
+</body>
+</html>

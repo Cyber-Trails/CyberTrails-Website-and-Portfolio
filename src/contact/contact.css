@@ -1,0 +1,37 @@
+/* Contact (2026-11-13): one floating pearl card (styles from ../publications/publications.css). */
+.contact-card { position: relative; display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; max-width: 960px; margin: 0 auto; padding: 44px 46px 40px; border-radius: 26px; }
+.contact-card h2 { margin: 20px 0 0; font: 400 40px/1.15 var(--serif); }
+.contact-card .note p { margin: 16px 0 0; font-size: 17px; line-height: 1.65; color: #1f3c66; }
+.contact-card .sig { font: italic 400 19px/1.3 var(--serif) !important; color: #1b4f93 !important; }
+.ways { display: flex; flex-direction: column; gap: 10px; margin-top: 26px; }
+.ways a { display: inline-flex; align-items: center; gap: 9px; width: fit-content; font-size: 15.5px; color: #0c4aa6; }
+.ways a:hover { color: #0a6fd6; }
+.ways svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.msg { display: flex; flex-direction: column; gap: 16px; }
+.msg label { display: flex; flex-direction: column; gap: 7px; font: 500 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: #2a5b9a; }
+.msg input, .msg textarea { font: 400 16.5px/1.5 var(--serif); color: #0a2350; padding: 12px 14px; border-radius: 12px; resize: vertical;
+  background: rgba(255,255,255,.55); border: 1px solid rgba(70,140,220,.35); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), inset 0 -8px 16px rgba(120,170,230,.12);
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease; }
+.msg input::placeholder, .msg textarea::placeholder { color: rgba(40,80,140,.5); }
+.msg input:focus, .msg textarea:focus { outline: none; background: rgba(255,255,255,.75); border-color: rgba(30,130,255,.75); box-shadow: 0 0 0 3px rgba(60,160,255,.18), inset 0 1px 0 rgba(255,255,255,.9); }
+.msg .acts { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+.msg button { border: 0; background: none; cursor: pointer; font-family: inherit; }
+.hint { margin: 2px 0 0; font-size: 14px; line-height: 1.5; color: #2a5b9a; }
+.hint.warn { color: #b3261e; }
+.contact-card + .floor { margin-top: 30px !important; min-height: 460px !important; display: flex; flex-direction: column; justify-content: flex-end; }   /* the floor fills the end of the page: no black band */
+/* phones and portrait tablets (Lane 1, 2026-11-16): the form sits under the thank-you note, fields full width, thumb-sized, no zoom on iPhone */
+@media (max-width: 900px) {
+  .contact-card { grid-template-columns: 1fr; gap: 30px; padding: 28px 20px 26px; border-radius: 22px; }
+  .contact-card h2 { font-size: 32px; }
+  .contact-card .note p { font-size: 16.5px; }
+  .ways a { min-height: 44px; font-size: 16px; overflow-wrap: anywhere; }
+  .msg { min-width: 0; }
+  .msg label { font-size: 12.5px; }
+  .msg input, .msg textarea { box-sizing: border-box; width: 100%; font-size: 16px; min-height: 48px; padding: 12px 14px; }
+  .msg textarea { min-height: 170px; }
+  .msg .acts { flex-direction: column; gap: 12px; }
+  .msg .acts .btn { width: 100%; height: 50px; justify-content: center; font-size: 16px; white-space: normal; }
+  .hint { font-size: 15px; }
+  .contact-card + .floor { min-height: 120px !important; margin-top: 12px !important; }
+  .lib-h { font-size: 40px; margin: 44px 0 24px; }
+}

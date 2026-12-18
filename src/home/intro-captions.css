@@ -1,0 +1,124 @@
+/* Lane 2 redo: the big key-word captions (lower third) and the small tags that sit on things in the scene */
+#ilabel { position: fixed; left: 0; right: 0; bottom: calc(max(18px, env(safe-area-inset-bottom)) + 84px); transform: none; z-index: 9; pointer-events: none; opacity: 0; transition: opacity .35s ease;
+  padding: 0 14px; border: 0; border-radius: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; white-space: normal; max-width: none; overflow: visible; text-align: center;
+  font-family: var(--body, system-ui), sans-serif; font-weight: 700; font-size: clamp(27px, 8.4vw, 54px); line-height: 1.1; letter-spacing: .03em; text-transform: uppercase; color: #fff;
+  text-shadow: 0 2px 18px rgba(0, 8, 30, .95), 0 0 2px rgba(0, 8, 30, .9); }
+#ilabel.on { opacity: 1; }
+#ilabel b { font-weight: 700; color: #7fe9ff; letter-spacing: .03em; margin: 0; }
+#ilabel.onwhite { color: #0a2a66; text-shadow: none; } #ilabel.onwhite b { color: #0b6fc0; }
+#itags span { position: absolute; transform: translate(-50%, -50%); padding: 5px 11px; border-radius: 999px; font-family: var(--mono, ui-monospace), monospace; font-size: 12px; letter-spacing: .08em; text-transform: none; white-space: nowrap;
+  color: #eaf7ff; background: rgba(4, 16, 44, .72); border: 1px solid rgba(127, 233, 255, .4); text-shadow: none; }
+#itags span.me { font-weight: 700; letter-spacing: .22em; color: #7fe9ff; }
+#itags span.ask { font-size: 13px; color: #fff; border-color: rgba(127, 233, 255, .8); }
+#itags span.ok { color: #9ff3ff; border-color: rgba(95, 214, 255, .8); }
+#itags span.no { color: #ffd0d6; border-color: rgba(255, 90, 110, .65); }
+#itags span.hold { transform: translate(-50%, -50%); color: #ffe0ad; border-color: rgba(255, 179, 71, .8); text-shadow: none; }
+#itags span.bad { color: #ffd0d6; border-color: rgba(255, 90, 110, .8); text-shadow: none; }
+#itags span.dev { color: #cfe6ff; border-color: rgba(159, 216, 255, .35); }
+@media (min-width: 861px) { #ilabel { bottom: 9vh; } #itags span { font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { #ilabel { transition: none; } }
+#ilabel.long { font-size: clamp(17px, 5.3vw, 34px); line-height: 1.22; letter-spacing: .05em; }
+#itags span.human { color: #ffe9c4; border-color: rgba(255, 217, 160, .8); }
+/* version 3 (Loy, 2026-11-21): the big title captions are gone. His words run as one quiet subtitle line, low on the screen, for visitors with the sound off */
+#ilabel, #ilabel.long { bottom: calc(max(18px, env(safe-area-inset-bottom)) + 62px); left: 50%; right: auto; transform: translateX(-50%); width: max-content; max-width: min(88vw, 34em); padding: 7px 14px; border-radius: 12px;
+  background: rgba(3, 12, 36, .58); font-family: var(--body, system-ui), sans-serif; font-weight: 500; font-size: clamp(14px, 3.9vw, 19px); line-height: 1.32; letter-spacing: .01em; text-transform: none; text-shadow: none; color: #eef6ff; }
+@media (min-width: 861px) { #ilabel, #ilabel.long { bottom: 7vh; } }
+/* the one entry tap (Loy, 2026-11-23): browsers play no sound before a tap, so when sound is refused the page waits here; the tap starts the intro with CIPHER's voice on */
+.enter-intro { position: fixed; left: 50%; bottom: calc(max(18px, env(safe-area-inset-bottom)) + 96px); transform: translateX(-50%); z-index: 11; min-height: 52px; padding: 14px 30px; border-radius: 999px;
+  font-family: var(--mono, ui-monospace, monospace); font-size: .86rem; letter-spacing: .24em; text-transform: uppercase; white-space: nowrap; color: #f2f8ff; cursor: pointer;
+  background: linear-gradient(180deg, rgba(40, 110, 220, .34), rgba(8, 30, 86, .62)); border: 1px solid rgba(159, 216, 255, .62);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .06) inset, 0 1px 0 rgba(255, 255, 255, .28) inset, 0 10px 34px rgba(4, 16, 60, .55), 0 0 26px rgba(70, 170, 255, .28);
+  -webkit-backdrop-filter: blur(10px) saturate(1.3); backdrop-filter: blur(10px) saturate(1.3); transition: opacity .45s ease, transform .45s ease, box-shadow .3s ease; animation: enterBreath 3.2s ease-in-out infinite; }
+.enter-intro:hover, .enter-intro:focus-visible { box-shadow: 0 0 0 1px rgba(255, 255, 255, .1) inset, 0 1px 0 rgba(255, 255, 255, .36) inset, 0 10px 34px rgba(4, 16, 60, .55), 0 0 34px rgba(90, 190, 255, .46); outline: none; }
+.enter-intro.gone { opacity: 0; transform: translateX(-50%) scale(1.06); pointer-events: none; }
+@keyframes enterBreath { 0%, 100% { border-color: rgba(159, 216, 255, .5); } 50% { border-color: rgba(190, 232, 255, .9); } }
+@media (prefers-reduced-motion: reduce) { .enter-intro { animation: none; } }
+/* until the visitor's first touch the browser allows no sound: the corner button says so and breathes softly, and a touch anywhere switches his voice on */
+.sound.ask { color: #f2f8ff; border-color: rgba(159, 216, 255, .75); box-shadow: 0 0 22px rgba(70, 170, 255, .3); animation: enterBreath 3.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .sound.ask { animation: none; } }
+/* "Welcome to CyberTrails" (Loy, 2026-11-23): a greeting, not a button. A little bigger than a button, set low so it never covers his throat; it does nothing and cannot be pressed */
+.welcome-intro { position: fixed; left: 50%; bottom: calc(max(18px, env(safe-area-inset-bottom)) + 176px); transform: translateX(-50%); z-index: 9; padding: 15px 34px; border-radius: 999px; pointer-events: none; user-select: none;
+  font-family: var(--mono, ui-monospace, monospace); font-size: 1.02rem; letter-spacing: .24em; text-transform: uppercase; white-space: nowrap; color: #f2f8ff;
+  background: linear-gradient(180deg, rgba(40, 110, 220, .3), rgba(8, 30, 86, .58)); border: 1px solid rgba(159, 216, 255, .55);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .06) inset, 0 1px 0 rgba(255, 255, 255, .26) inset, 0 10px 34px rgba(4, 16, 60, .5), 0 0 26px rgba(70, 170, 255, .22);
+  -webkit-backdrop-filter: blur(10px) saturate(1.3); backdrop-filter: blur(10px) saturate(1.3); opacity: 0; transition: opacity .7s ease; }
+.welcome-intro.on { opacity: 1; }
+body.done .welcome-intro { display: none; }
+@media (max-width: 420px) { .welcome-intro { font-size: .9rem; letter-spacing: .2em; padding: 14px 24px; } }
+@media (min-width: 861px) { .welcome-intro { bottom: 15vh; font-size: 1.1rem; } }
+@media (min-width: 861px) { .welcome-intro { bottom: 3.5vh; } #ilabel, #ilabel.long { bottom: 12.5vh; } }   /* computer: the welcome sits low on his chest, well clear of his throat; his words run just above it */
+/* Loy, 2026-11-23: "Welcome to CyberTrails" moves to the TOP as the site title: plain lettering with a soft glow, no pill, nothing to press */
+.welcome-intro { top: calc(max(14px, env(safe-area-inset-top)) + 12px); bottom: auto; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+  font-family: var(--display, system-ui), sans-serif; font-weight: 600; font-size: clamp(17px, 5vw, 30px); letter-spacing: .2em; text-shadow: 0 0 18px rgba(80, 180, 255, .6), 0 1px 2px rgba(0, 0, 0, .55); }
+@media (max-width: 420px) { .welcome-intro { font-size: 17px; letter-spacing: .17em; padding: 0; } }
+@media (min-width: 861px) { .welcome-intro { bottom: auto; font-size: clamp(22px, 2.1vw, 34px); } #ilabel, #ilabel.long { bottom: 7vh; } }
+/* Loy, 2026-11-25: the title is a headline: a bit bigger, written "CyberTrails" (not all capitals), and clear of his head on every device */
+.welcome-intro { text-transform: none; letter-spacing: .08em; font-size: clamp(20px, 6.2vw, 26px); }
+@media (max-width: 420px) { .welcome-intro { font-size: clamp(20px, 6.2vw, 26px); letter-spacing: .08em; } }
+@media (min-width: 861px) { .welcome-intro { font-size: clamp(28px, 2.6vw, 44px); } }
+@media (min-aspect-ratio: 1/1) { #idle { top: clamp(56px, 12vh, 96px); height: calc(100vh - clamp(56px, 12vh, 96px)); } }   /* wide screens: he starts below the headline */
+
+/* the opening logo and its glass pane (Loy, 2026-12-10) */
+#idle { opacity: 0; }   /* he is not on screen until the emblem has turned into him: no poster of him before the intro starts (Loy, 2026-12-10) */
+#logo { opacity: 1; position: fixed; z-index: 8; width: min(90vw, 60vh, 640px); height: min(90vw, 60vh, 640px); left: 50%; top: 47%; transform: translate(-50%, -50%); object-fit: cover; pointer-events: none; will-change: opacity;
+  -webkit-mask-image: radial-gradient(closest-side, #000 80%, transparent 100%); mask-image: radial-gradient(closest-side, #000 80%, transparent 100%); }
+#crack { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 8; pointer-events: none; }
+body.done #logo, body.done #crack { display: none; }
+
+/* the touch-to-start button under the emblem (Loy, 2026-12-10): same size and look as the corner buttons, breathing softly until it is touched */
+.gate-btn { position: fixed; left: 50%; top: 66%; transform: translateX(-50%); z-index: 10; padding: 9px 18px; min-height: 40px; border-radius: 999px; font-family: var(--mono); font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+  color: #f2f8ff; cursor: pointer; background: rgba(10, 24, 44, .45); border: 1px solid rgba(159, 216, 255, .75); box-shadow: 0 0 22px rgba(70, 170, 255, .3); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); animation: enterBreath 3.2s ease-in-out infinite; white-space: nowrap; }
+.gate-btn:hover { border-color: rgba(159, 216, 255, 1); }
+@media (prefers-reduced-motion: reduce) { .gate-btn { animation: none; } }
+body.gate .sound, body.gate .skip { opacity: 0; pointer-events: none; }
+
+/* 2026-12-10 (Loy's iPhone recording): before the emblem and its button are on screen the page showed Sound on, Skip intro, the small header and the headline for a moment. Nothing but the emblem shows until the touch. */
+body.pre .sound, body.pre .skip, body.pre .topbar, body.pre .welcome, body.pre .copyright { visibility: hidden; animation: pre-show 0s linear 15s forwards; }
+@keyframes pre-show { to { visibility: visible; } }   /* safety: if the script ever fails, the page appears after 15 s */
+
+/* 2026-12-10 (Loy): lift CIPHER a little. Same size, higher: phone 10vh, computer 6vh, so there is clear air between his head and the headline and his words fall lower on his chest, off his neck. */
+#idle { top: -12vh; }
+@media (min-aspect-ratio: 1/1) { #idle { top: calc(clamp(56px, 12vh, 96px) - 8vh); height: calc(100vh - clamp(56px, 12vh, 96px)); } }
+
+/* 2026-12-10 (Loy): on the phone his words sit closer under him (lifted with him), only while he is on screen: the opening and the closing. The Gateway scene's captions are untouched. */
+@media (max-width: 860px) { body.onhim #ilabel, body.onhim #ilabel.long { bottom: calc(max(18px, env(safe-area-inset-bottom)) + 62px + 12vh); } }
+
+/* Loy, 2026-12-14: Enter, Sound on and Skip intro get the same gel-like liquid glass as the menu tabs on the other pages: a lit upper half, a bright thin rim, a blue glow from below, serif capitals. Size and place are unchanged. */
+.enter, .sound, .skip, .gate-btn, .enter-intro { font-family: Georgia, "Times New Roman", serif; font-weight: 600; text-transform: uppercase; color: #f4f9ff; text-shadow: 0 1px 6px rgba(0, 20, 70, .6);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .42) 0%, rgba(255, 255, 255, .08) 46%, rgba(255, 255, 255, 0) 50%), linear-gradient(180deg, rgba(110, 185, 255, .5) 0%, rgba(40, 110, 225, .5) 55%, rgba(10, 42, 120, .72) 100%);
+  border: 1px solid rgba(205, 230, 255, .72);
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .8), inset 0 -9px 14px -7px rgba(95, 214, 255, .6), inset 0 0 0 1px rgba(255, 255, 255, .07), 0 0 22px rgba(80, 170, 255, .28), 0 8px 24px rgba(0, 10, 40, .5);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4); backdrop-filter: blur(10px) saturate(1.4); }
+.enter:hover, .sound:hover, .skip:hover, .gate-btn:hover, .enter-intro:hover, .enter:focus-visible, .sound:focus-visible, .skip:focus-visible { color: #fff; border-color: rgba(230, 244, 255, .95);
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .9), inset 0 -9px 14px -7px rgba(95, 214, 255, .8), 0 0 30px rgba(100, 190, 255, .45), 0 8px 24px rgba(0, 10, 40, .5); }
+.sound, .skip, .gate-btn { font-size: .86rem; letter-spacing: .12em; }
+.enter { font-size: 1.05rem; letter-spacing: .22em; }
+
+/* the background-music button (Loy, 2026-12-14): small, round, same gel glass as the other buttons; bottom right on every screen, clear of Enter */
+.musicbtn { position: fixed; right: 26px; bottom: 22px; z-index: 10; width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; color: #f4f9ff;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .42) 0%, rgba(255, 255, 255, .08) 46%, rgba(255, 255, 255, 0) 50%), linear-gradient(180deg, rgba(110, 185, 255, .5) 0%, rgba(40, 110, 225, .5) 55%, rgba(10, 42, 120, .72) 100%);
+  border: 1px solid rgba(205, 230, 255, .72); box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .8), inset 0 -9px 14px -7px rgba(95, 214, 255, .6), 0 0 22px rgba(80, 170, 255, .28), 0 8px 24px rgba(0, 10, 40, .5);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4); backdrop-filter: blur(10px) saturate(1.4); transition: opacity .6s ease, box-shadow .3s ease; -webkit-tap-highlight-color: transparent; }
+.musicbtn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.musicbtn:hover, .musicbtn:focus-visible { border-color: rgba(230, 244, 255, .95); box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .9), inset 0 -9px 14px -7px rgba(95, 214, 255, .8), 0 0 30px rgba(100, 190, 255, .45), 0 8px 24px rgba(0, 10, 40, .5); outline: none; }
+body.intro .musicbtn { display: none; }
+@media (max-width: 860px) { .musicbtn { right: 14px; bottom: max(30px, calc(env(safe-area-inset-bottom) + 24px)); } }
+@media (prefers-reduced-motion: reduce) { .musicbtn { transition: none; } }
+
+/* computers (Mildred, 2026-12-14): the speaker button sits further in from the corner, about four fifths across, level with Enter */
+@media (min-width: 861px) { .musicbtn { right: auto; left: 80%; bottom: 15px; } }
+
+/* 2026-12-15: his chest is back (video is now 720x810, 12.5% taller; same head size and place). Phone: shift the taller frame down by the extra height/2 so his head stays put and the chest grows below. Wide screens: the frame reaches the bottom edge, and the words sit in the dark strip under the chest instead of on it. */
+#idle { top: calc(-12vh + 6.25vw); }
+@media (min-aspect-ratio: 1/1) { #idle { top: calc(clamp(56px, 12vh, 96px) - 8vh); height: calc(100vh - (clamp(56px, 12vh, 96px) - 8vh)); } }
+@media (min-width: 861px) { #ilabel, #ilabel.long { bottom: 2.5vh; } }
+
+/* Loy, 2026-12-15: his subtitle line gets the same gel-like liquid glass as Enter / Sound / Skip (lit upper half, bright thin rim, blue glow from below), not plain dark blue. The blue body stays deep enough for white text to read clearly. */
+#ilabel, #ilabel.long { color: #fff; text-shadow: 0 1px 5px rgba(0, 14, 56, .85); border: 1px solid rgba(205, 230, 255, .62); border-radius: 16px; padding: 8px 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .30) 0%, rgba(255, 255, 255, .05) 46%, rgba(255, 255, 255, 0) 50%), linear-gradient(180deg, rgba(70, 140, 235, .50) 0%, rgba(24, 80, 190, .56) 55%, rgba(8, 32, 100, .74) 100%);
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .7), inset 0 -8px 12px -7px rgba(95, 214, 255, .55), 0 0 18px rgba(80, 170, 255, .25), 0 6px 18px rgba(0, 10, 40, .45);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4); backdrop-filter: blur(10px) saturate(1.4); }
+#ilabel.onwhite { color: #fff; }
+
+/* Loy, 2026-12-15: the big "Welcome to CyberTrails" no longer stands over the Connectome (the intro already welcomes the visitor). The heading stays in the page for screen readers and search, but is not drawn. */
+.welcome h1 { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; opacity: 0; pointer-events: none; }
